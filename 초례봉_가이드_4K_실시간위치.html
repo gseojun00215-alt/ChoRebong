@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>초례봉 등산 · 관광 가이드</title>
+<meta name="claude:search" content="대구 동구 팔공산맥 남동쪽 초례봉(635.7m) 등산 안내 모바일 웹앱입니다. 공식 자료와 언론 기록으로 검증한 코스, 설화와 사실의 구분, 안전 수칙, 준비물 체크리스트, 스톱워치, 출처 목록, 개념적 3D 지형도(실제 DEM 아님)를 제공합니다. 초록과 하늘색 톤입니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f8f2;--card:#fff;--ink:#1c2b21;--mute:#556a5b;--g:#1f6b3a;--g2:#2e8b4f;--sky:#2f9fd3;--skyl:#e3f3fb;--line:#dbe6d9;--warn:#b4400c;--warnbg:#fff1e6;--rest:#e8f6ec;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.65;font-size:16px;word-break:keep-all}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--g);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 14px}
+header b{font-size:1.05rem}
+button{font-family:inherit}
+.hb{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:20px;padding:8px 14px;font-size:.88rem;cursor:pointer}
+main{max-width:640px;margin:0 auto;padding:0 14px 40px}
+.hero{margin:0 -14px;padding:30px 18px 22px;color:#fff;background:linear-gradient(180deg,#2f9fd3 -70%,#2e8b4f 45%,#14502b)}
+.hero h1{margin:0 0 4px;font-size:1.75rem}.hero p{margin:6px 0}
+.elev{display:inline-block;background:rgba(255,255,255,.22);border-radius:20px;padding:3px 12px;font-size:.85rem;margin-bottom:8px}
+.nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--hh,54px));z-index:19;display:flex;align-items:center;gap:6px;overflow-x:auto;overflow-y:hidden;background:var(--bg);margin:0 -14px;padding:10px 14px;border-bottom:1px solid var(--line);scrollbar-width:none;overscroll-behavior-x:contain;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nv{flex:0 0 auto;scroll-snap-align:center;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:9px 15px;font-size:.92rem;cursor:pointer;white-space:nowrap;min-height:42px}.nv:focus-visible,.tab:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.nv[aria-selected="true"]{background:var(--g);color:#fff;border-color:var(--g)}
+.pane{display:none}.pane.on{display:block}
+h2{font-size:1.22rem;margin:24px 0 10px;color:var(--g)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.card h3{margin:0 0 4px;font-size:1.03rem}
+.card p{margin:5px 0;color:var(--mute);font-size:.94rem}
+.kv{display:grid;grid-template-columns:92px 1fr;gap:4px 10px;font-size:.93rem}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+.b{display:inline-block;border-radius:6px;padding:0 7px;font-size:.72rem;font-weight:600;margin-right:4px;vertical-align:middle;line-height:1.7}
+.b.o{background:var(--g);color:#fff}.b.m{background:var(--sky);color:#fff}.b.w{background:var(--warn);color:#fff}.b.u{background:#e3e8e4;color:#46564b}.b.l{background:#3b4a8f;color:#fff}
+.sr{font-size:.74rem;margin-left:2px}.sr a{color:var(--g);text-decoration:underline;cursor:pointer;padding:0 1px}
+.note{font-size:.82rem;color:var(--mute);margin-top:8px}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tab{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 4px;font-size:.8rem;cursor:pointer;line-height:1.3}
+.tab b{display:block;font-size:.95rem}
+.tab[aria-selected="true"]{background:var(--g);color:#fff;border-color:var(--g)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:var(--skyl);border-radius:20px;padding:3px 10px;font-size:.8rem}
+.sw{display:flex;align-items:center;justify-content:space-between;background:var(--rest);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:10px 0 14px}
+.sw label{font-weight:600;cursor:pointer;flex:1}
+.sw input{width:46px;height:26px;appearance:none;-webkit-appearance:none;background:#b8c6bc;border-radius:20px;position:relative;cursor:pointer;transition:.2s;flex:none}
+.sw input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}
+.sw input:checked{background:var(--g2)}.sw input:checked::after{left:23px}
+.tl{list-style:none;margin:0 0 0 8px;padding:0 0 0 22px;border-left:3px solid var(--line)}
+.st{position:relative;margin:0 0 12px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.st::before{content:"";position:absolute;left:-33px;top:14px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid #9aa89e}
+.st.o{background:var(--rest);border-color:var(--g2)}.st.o::before{background:var(--g2);border-color:var(--g2)}
+.st.w{background:var(--warnbg);border-color:var(--warn)}.st.w::before{border-color:var(--warn)}
+.st .t{font-size:.78rem;color:var(--mute)}.st h4{margin:0;font-size:1rem}.st p{margin:4px 0 0;font-size:.9rem;color:var(--mute)}
+.tip{margin-top:6px;font-size:.88rem}
+.btn{background:var(--g);color:#fff;border:0;border-radius:12px;padding:13px 18px;font-size:1rem;cursor:pointer;width:100%}
+.btn.s{background:transparent;color:var(--g);border:1px solid var(--g);width:auto;padding:8px 14px;font-size:.85rem}
+.btn:disabled{opacity:.45;cursor:default}
+.bar{height:12px;background:var(--line);border-radius:10px;overflow:hidden;margin:6px 0 12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sky),var(--g2));transition:width .3s}
+.ck{list-style:none;margin:0;padding:0}.ck li{margin-bottom:6px}
+.ck label{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:var(--g2);flex:none}
+.ck input:checked+span{text-decoration:line-through;color:var(--mute)}
+.swd{text-align:center;font-size:2.6rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--g);margin:4px 0 12px}
+.swb{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin-top:10px}
+.swb .btn{padding:15px 6px}.swb .o{background:var(--sky);color:#06222f}.swb .g{background:var(--line);color:var(--ink)}
+select,input[type=text]{width:100%;font-size:1rem;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-family:inherit}
+label.l{display:block;font-size:.85rem;color:var(--mute);margin:10px 0 4px}
+.pl{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pl button{border:1px solid var(--line);background:var(--skyl);border-radius:16px;padding:6px 11px;font-size:.82rem;cursor:pointer;color:var(--ink)}
+.lap{display:flex;justify-content:space-between;gap:8px;padding:9px 2px;border-bottom:1px solid var(--line);font-size:.92rem}
+.lap small{color:var(--mute);display:block}.lap b{font-variant-numeric:tabular-nums;text-align:right}
+.src{padding:0;margin:0;list-style:none}.src li{padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem}
+.src li.hl{background:var(--skyl)}
+.src a{color:var(--g);word-break:break-all}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-top:10px}
+summary{font-weight:600;cursor:pointer}
+details ul{margin:8px 0 0;padding-left:20px;font-size:.9rem}
+.mapbox{position:relative;height:auto;aspect-ratio:16/9;max-height:480px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(#bfe3f5,#e9f5ee);touch-action:none}
+.mapbox canvas{display:block;width:100%;height:100%;touch-action:none}
+.mapbadge{position:absolute;left:8px;top:8px;z-index:3;background:rgba(180,64,12,.92);color:#fff;font-size:.75rem;padding:4px 10px;border-radius:14px;pointer-events:none}
+.maploading,.maperr{position:absolute;inset:0;z-index:4;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;background:rgba(244,248,242,.94);font-size:.95rem}
+.maploading::before{content:"";width:22px;height:22px;border:3px solid var(--line);border-top-color:var(--g2);border-radius:50%;margin-right:10px;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.mbar{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.mbar button{flex:1;min-width:84px;border:1px solid var(--g);background:#fff;color:var(--g);border-radius:10px;padding:10px 6px;font-size:.88rem;cursor:pointer}
+.lgd{display:flex;align-items:center;gap:8px;font-size:.88rem;margin:6px 0}
+.lgd i{display:inline-block;width:26px;height:6px;border-radius:3px;flex:none}
+footer{max-width:640px;margin:0 auto;padding:0 14px calc(90px + env(safe-area-inset-bottom,0px))}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));background:var(--warn);color:#fff;border:0;border-radius:30px;padding:12px 18px;font-size:.92rem;box-shadow:0 4px 14px rgba(0,0,0,.3);cursor:pointer;z-index:15}
+.ov{position:fixed;inset:0;background:rgba(5,20,10,.65);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.ov.on{display:flex}
+.md{background:#fff;color:var(--ink);border-radius:18px;max-width:480px;width:100%;max-height:88vh;overflow:auto;padding:20px 18px}
+.md h2{margin:0 0 8px;font-size:1.18rem;color:var(--ink)}.md h3{margin:14px 0 6px;font-size:1rem;color:var(--g)}
+.md ul{margin:0;padding-left:20px;font-size:.92rem}.md li{margin-bottom:6px}
+.md .em{background:var(--warnbg);border-radius:10px;padding:8px 12px;font-size:.88rem;margin-top:12px}
+</style>
+</head>
+<body>
+<header id="hd"><b>⛰️ 초례봉 가이드</b><button class="hb" id="hOpen">⚠️ 안전 수칙</button></header>
+
+<main id="mn">
+<section class="hero">
+  <span class="elev">해발 635.7m (대구시·백과 표기)</span>
+  <h1>초례봉 (초례산)</h1>
+  <p>대구 동구, 팔공산맥 남동쪽에 있는 봉우리. 정상에서 대구 시가지와 팔공산 능선이 보입니다.</p>
+  <p style="font-size:.85rem;opacity:.9">이 가이드는 공식 자료·언론 기록으로 확인한 내용만 싣고, 확인하지 못한 내용은 그렇다고 표시합니다.</p>
+</section>
+
+<nav class="nav" id="nav" role="tablist" aria-label="가이드 메뉴">
+  <button class="nv" role="tab" id="tab-intro" aria-controls="p-intro" tabindex="0" data-p="intro" aria-selected="true">🌄 소개</button>
+  <button class="nv" role="tab" id="tab-story" aria-controls="p-story" tabindex="-1" data-p="story" aria-selected="false">📜 유래</button>
+  <button class="nv" role="tab" id="tab-course" aria-controls="p-course" tabindex="-1" data-p="course" aria-selected="false">🥾 코스</button>
+  <button class="nv" role="tab" id="tab-map" aria-controls="p-map" tabindex="-1" data-p="map" aria-selected="false">🗺 3D 지도</button>
+<button class="nv" role="tab" id="tab-safety" aria-controls="p-safety" tabindex="-1" data-p="safety" aria-selected="false">🛟 안전·규정</button>
+  <button class="nv" role="tab" id="tab-check" aria-controls="p-check" tabindex="-1" data-p="check" aria-selected="false">🎒 준비물</button>
+  <button class="nv" role="tab" id="tab-time" aria-controls="p-time" tabindex="-1" data-p="time" aria-selected="false">⏱ 스톱워치</button>
+</nav>
+<p class="note" style="margin:4px 0 0;text-align:center">모바일에서는 위 메뉴를 좌우로 밀어 다른 탭을 볼 수 있어요.</p>
+
+<div class="pane on" id="p-intro"><h2>기본 정보</h2><div class="card"><dl class="kv" id="kv"></dl></div>
+<h2>핵심 매력</h2><div id="feat"></div>
+<p class="note">표기 안내: <span class="b o">공식</span>대구시 등 공공기관 자료 <span class="b m">언론</span>신문 기사·산행기 <span class="b l">법령</span>법령·정부 안내 <span class="b w">주의</span><span class="b u">미확인</span>근거를 찾지 못함</p></div>
+
+<div class="pane" id="p-story"><h2>이름의 유래와 이야기</h2>
+<p class="note" style="margin-top:0">전해 내려오는 이야기(설화)와 역사적으로 확인된 사실을 나누어 적었습니다. 설화는 사실로 입증된 내용이 아닙니다.</p>
+<div id="story"></div></div>
+
+<div class="pane" id="p-course"><h2>등산 코스 안내</h2>
+<div class="tabs" id="tabs" role="tablist"></div><div id="cinfo"></div>
+<div class="sw"><label for="onlyO">✅ 공식 안내에 적힌 지점만 보기</label><input type="checkbox" id="onlyO"></div>
+<ol class="tl" id="tl"></ol><div id="cnote"></div></div>
+
+<div class="pane" id="p-map"><h2>3D 지형 지도</h2>
+<div class="card" style="background:var(--rest);border-color:var(--g2)"><b>실제 고도 자료 기반 3D 지형</b>
+<p style="color:var(--ink)">NASA/USGS SRTM 자료를 약 250m 간격으로 재표본화한 고도 데이터를 불러와 지형을 구성합니다. 따라서 작은 바위·좁은 계곡과 세밀한 사면은 표현되지 않을 수 있습니다. 마커 위치와 등산로는 GPS 검증 자료가 아니므로 길 안내용으로 사용하지 마세요.</p></div>
+<div class="mapbox" id="mapBox"><span class="mapbadge">SRTM 기반 고도 자료 · 약 250m 격자</span>
+ <div class="maploading" id="mapLoad">3D 지형을 불러오는 중…</div>
+ <div class="maperr" id="mapErr" style="display:none"><div><b>3D 지도를 표시할 수 없습니다</b><p id="mapErrMsg" style="margin:6px 0"></p><p style="font-size:.85rem;color:var(--mute)">대체 안내: 정상(초례봉, 해발 635.7m)에서 북서쪽으로 낙타봉·환성산 방향 능선이 이어집니다. 아래 지점 설명은 그대로 볼 수 있어요.</p><button class="btn s" id="mapRetry">다시 시도</button></div></div>
+</div>
+<div class="mbar"><button id="mvHome">초기 시점</button><button id="mvAll">전체 보기</button><button id="mvTop">정상으로</button></div>
+<div class="card" id="gpsCard">
+ <b>📍 실시간 내 위치</b>
+ <p id="gpsStatus" style="color:var(--mute);margin:6px 0 10px">버튼을 누르면 위치 권한을 요청합니다. 위치는 이 기기의 지도에만 표시되며 서버로 전송하지 않습니다.</p>
+ <div class="mbar" style="margin:0"><button id="gpsStart" type="button">내 위치 표시 시작</button><button id="gpsStop" type="button" disabled>위치 표시 중지</button><button id="gpsFocus" type="button" disabled>내 위치로 이동</button></div>
+ <p class="note">HTTPS 연결과 위치 권한이 필요합니다. 위치 표시를 원하지 않으면 중지 버튼을 누르세요. 위치 정보가 포함된 화면을 다른 사람과 공유할 때 주의하세요.</p>
+</div>
+<label class="l" for="mapEx" id="mapExL">높이 배율 ×1.0 (시각 보정, 실제 배율 아님)</label><input type="range" id="mapEx" min="0.5" max="2" step="0.1" value="1" style="width:100%">
+<p class="note">조작: 드래그로 회전 · 휠 또는 두 손가락으로 확대·축소 · 두 손가락 드래그로 이동. 최대 3840×2160급 렌더링(화면 비율·기기 성능에 따라 조정). 확대해도 원천 고도 데이터보다 더 세밀한 실제 지형 정보가 생기지는 않습니다. 마커를 누르면 설명이 나옵니다.</p>
+<p class="note" id="mapRenderInfo">렌더링 해상도 확인 중…</p>
+<div class="card" id="mapInfo"><p>지도의 마커를 눌러 보세요.</p></div>
+<h3 style="color:var(--g)">등산로 범례</h3>
+<div class="card"><div class="lgd"><i style="background:#2e8b4f"></i>매여종점 출발(코스 1) — <b>경로 데이터 미확인</b>, 선을 그리지 않음</div>
+<div class="lgd"><i style="background:#2f7fd3"></i>동곡지 출발(코스 2, 요청하신 ‘나불지’ 대신) — <b>경로 데이터 미확인</b></div>
+<div class="lgd"><i style="background:#e8821e"></i>환성산 연계 능선(코스 3) — <b>경로 데이터 미확인</b></div>
+<p class="note">공식 등산로 GPS 좌표는 확인하지 못해 경로선을 표시하지 않았습니다. 출발점·갈림길도 지도에 임의로 찍지 않았습니다. 지형은 실제 고도 타일을 사용하지만 원천 DEM의 해상도 한계가 있으며, 마커의 평면 위치는 참고용 배치입니다.</p></div>
+<h3 style="color:var(--g)">데이터 구분</h3>
+<div class="card"><p><span class="b o">실제 고도 자료</span>AWS Terrain Tiles의 Terrarium 고도 타일(SRTM 등 원천 DEM)을 사용합니다. 타일 줌 12에서 약 30m급 지표 간격이며, 3D 표면은 부드럽게 보이도록 보간합니다. 보간은 원천 데이터에 없는 지형 정보를 새로 만들지 않습니다.</p>
+<p><span class="b m">참고·근사</span>초례봉 정상의 표기 고도 635.7m <span class="sr">[<a data-s="1">1</a>][<a data-s="3">3</a>]</span> · 마커의 평면 위치·능선 방향 · 등산로 GPS 경로. 마커는 길 안내용이 아닙니다.</p></div>
+<details><summary>3D 지도에 표시하지 않은 지점</summary><ul><li>매여종점·동곡지·도림사 등 출발지: 좌표 미확인</li><li>‘나불지’ 출발: 근거 없음(삭제)</li><li>쉼터(가팔환초 쉼터 등)·갈림길(매환초 삼거리 등): 이름은 공식 자료에 있으나 위치 좌표 미확인</li><li>헬기장·전망 데크·화장실: 존재 자체를 확인하지 못함</li></ul></details>
+</div>
+<div class="pane" id="p-safety"><h2>안전 수칙 · 규정</h2>
+<p class="note" style="margin-top:0">각 항목이 법령인지, 공식 권고인지, 일반 에티켓인지 구분했습니다.</p><div id="safe"></div></div>
+
+<div class="pane" id="p-check"><h2>등산 준비물 체크리스트</h2><div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b id="pt">0 / 0 준비 완료</b><button class="btn s" id="reset">초기화</button></div>
+  <div class="bar"><i id="pb"></i></div><ul class="ck" id="ck"></ul></div></div>
+
+<div class="pane" id="p-time"><h2>산행 스톱워치</h2>
+<div class="card"><div class="swd" id="swd">00:00:00.0</div>
+ <label class="l" for="swc">기록할 코스 (시작 후에는 변경할 수 없어요)</label><select id="swc"></select>
+ <label class="l" for="swp">구간 이름 (직접 입력하거나 아래에서 고르세요)</label>
+ <input type="text" id="swp" maxlength="30" placeholder="예: 쉼터에서 휴식, 삼거리 도착" autocomplete="off">
+ <div class="pl" id="chips"></div>
+ <div class="swb"><button class="btn" id="swGo">시작</button><button class="btn o" id="swLap">구간 기록</button><button class="btn g" id="swReset">초기화</button></div>
+ <p class="note" id="swnote">기록은 이 기기의 브라우저에 저장되며 새로고침해도 이어집니다.</p></div>
+<div class="card" id="lapCard" style="display:none"><div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0" id="lapH">구간 기록</h3><button class="btn s" id="swUndo">마지막 기록 삭제</button></div><div id="laps"></div></div></div>
+</main>
+
+<footer>
+<h2>정보 출처 및 검증 자료</h2>
+<p class="note" style="margin-top:0">각 항목 옆의 [번호]를 누르면 해당 출처로 이동합니다. 링크는 조사 과정에서 실제로 조회된 주소만 실었습니다.</p>
+<ol class="src" id="src"></ol>
+<details><summary>확인하지 못한 정보 (이 앱에 싣지 않음)</summary><ul id="unv"></ul></details>
+<p class="note">3D 지도는 실제 측량 지형이 아닌 개념도입니다. 등산로 GPS 좌표와 출발지 위치를 검증하지 못해 실제 경로선은 표시하지 않았습니다. 실제 산행은 현장 이정표와 최신 지도 앱을 함께 확인하세요.</p>
+<div style="margin-top:14px"><button class="btn" id="bOpen">⚠️ 안전 수칙 &amp; 산행 에티켓 다시 보기</button></div>
+</footer>
+<button class="fab" id="fOpen">🆘 안전 수칙</button>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mt">
+ <div class="md">
+  <h2 id="mt">⛰️ 초례봉 산행 안전 수칙 &amp; 에티켓</h2>
+  <h3>🛟 안전 수칙 (공식 권고 포함)</h3>
+  <ul>
+   <li>지정된 등산로만 이용하고, 입산통제 구역은 들어가지 마세요.</li>
+   <li>해 지기 1~2시간 전에는 하산을 시작하세요(소방청 안내).</li>
+   <li>사고 시 국가지점번호판·산악위치표지판·눈에 띄는 지형지물을 확인해 119에 신고하세요.</li>
+   <li>낙타봉~초례봉 방면 등 바위·로프 구간은 천천히 이동하세요(산행 기록 기준).</li>
+  </ul>
+  <h3>📋 법령</h3>
+  <ul><li>산림과 그 인접지역에서는 불 피우기, 화기 소지, 흡연이 금지됩니다(산림보호법 제34조). 지정된 장소 밖의 취사·야영도 안 됩니다.</li></ul>
+  <h3>🌲 산행 에티켓 (일반 권고)</h3>
+  <ul><li>쓰레기는 되가져가기 · 좁은 길에서는 양보와 인사 · 반려동물은 목줄 착용 · 등산스틱은 고무캡 사용</li></ul>
+  <div class="em">긴급 상황: <b>119</b>. 세부 근거는 ‘안전·규정’ 탭과 하단 출처를 확인하세요.</div>
+  <p style="margin:14px 0 0"><button class="btn" id="mClose">확인하고 가이드 보기</button></p>
+ </div>
+</div>
+
+<script>
+var SRC=[
+ ["대구광역시 · 팔공산왕건길(코스 8개 구간·초례봉 소개)","https://www.daegu.go.kr/cts/index.do?menu_id=00000884"],
+ ["대구광역시 · 팔공산녹색길(동구 공원녹지과 산림휴양팀 문의처 053-662-3504)","https://www.daegu.go.kr/cts/index.do?menu_id=00000885"],
+ ["한국민족문화대백과사전 · 팔공산(산 높이·팔공산맥)","https://encykorea.aks.ac.kr/Article/E0059697"],
+ ["매일신문(2008.9.18) · [종점투어] 안심역 — 신방골·초례청 답사","https://www.imaeil.com/page/view/2008091806514185522"],
+ ["경북매일(2015.5.1) · 대구 팔공산맥 — 환성산~낙타봉~초례산 산행기","https://kbmaeil.com/article/201505010129159"],
+ ["경북매일(2023.1.10) · ‘선녀와 나무꾼’ 그리고 소통","https://kbmaeil.com/article/202301090352281"],
+ ["정책브리핑 · 소방청, 단풍철 산악사고 안전 수칙(지정 등산로·119 신고)","https://www.korea.kr/news/policyNewsView.do?newsId=148973325"],
+ ["정책브리핑 · 산행 안전 수칙(해 지기 1~2시간 전 하산)","https://m.korea.kr/multi/visualNewsView.do?newsId=148973698"],
+ ["산림청 · 2025 산불 제대로 알기(산림보호법 제34조 Q&A)","https://nifos.forest.go.kr/kfs/images/data/down/sb_2_03.pdf"],
+ ["정책브리핑 · 산불 관련 벌칙·과태료 상향(산림청, 2026.11.17)","https://m.korea.kr/multi/visualNewsView.do?newsId=148975879"],
+ ["경북매일(2026.10) · 대구소방 가을철 산행 안전관리","https://www.kbmaeil.com/article/20261026500486"],
+ ["대구광역시 · 산림녹화 및 산림휴양공간 조성(산림유전자원보호구역 항목)","https://www.daegu.go.kr/env/index.do?menu_id=00001243"],
+ ["이데일리(2026.11.4) · 대구 제2수목원 착공, 동구 초례산 자락","https://www.edaily.co.kr/News/Read?newsId=05057766645642440&mediaCodeNo=257"],
+ ["산림청 입산통제구역 안내(산림청 자료에 기재된 주소)","https://hiking.kworks.co.kr/new_intro.aspx"],
+ ["경북매일(2015.12) · 팔공산맥 산 높이 표기(초례산 648m)","https://kbmaeil.com/article/201512110148160"],
+ ["매일신문(2014.9.6) · 갓바위~환성산~초례봉 — 팔공산 동부능선 약 17km","https://www.imaeil.com/page/view/2014090607073013774"]
+];
+var UNV=["초례봉 정상이 경산시와 맞닿는지(행정 경계) — 공식 자료 미확인. 대구시 자료는 동구의 팔공산맥 남동쪽으로 소개합니다.","정상 전망 데크·헬기장·화장실·식수대·벤치·평상의 존재와 위치 — 확인 자료 없음, 그래서 싣지 않았습니다.","‘학술림’ 지정 여부 — 확인하지 못함(대구시 산림 자료에는 ‘산림유전자원보호구역’ 항목에 초례봉이 함께 적혀 있으나 의미는 확인 필요).","‘나불지’ 출발 코스 — 근거를 찾지 못해 삭제했습니다.","매여종점·동곡지 대중교통 노선 번호, 공식 주차장 현황 — 미확인.","초례봉 구간의 119 위치표지판 번호·설치 위치 — 미확인.","원점회귀 공식 코스(왕복 거리·시간) — 공식 자료에 없음.","한국관광공사·국가유산청·경산시청·국토지리정보원 자료 — 초례봉을 직접 다룬 페이지를 찾지 못함.","역사 기록에서 왕건의 초례봉 제사 — 이를 직접 확인한 사료는 찾지 못함(설화로 표기).","‘정상 바위가 초례청을 닮았다’는 표현 — 근거 없음, 삭제. 초례청은 신방골 계곡의 건물로 소개됨(2008년 기사).","정확한 좌표 데이터 — 공식 확인 불가, 지도 미탑재."];
+function sref(a){return a&&a.length?'<span class="sr">'+a.map(function(n){return '[<a data-s="'+n+'">'+n+'</a>]'}).join("")+'</span>':""}
+function bd(k){var m={o:["o","공식"],m:["m","언론"],l:["l","법령"],w:["w","주의"],u:["u","미확인"],g:["u","일반 권고"]};var x=m[k]||m.u;return '<span class="b '+x[0]+'">'+x[1]+'</span>'}
+var KV=[["높이","635.7m "+bd("o")+sref([1,3])+" · 일부 산행기는 648m로 적어 자료마다 다름 "+sref([15])],
+["위치","대구 동구, 팔공산맥 남동쪽 "+bd("o")+sref([1,3])+"<br>경산시 경계 걸침 여부: "+bd("u")],
+["다른 이름","초례산·초례봉을 함께 사용 "+bd("o")+sref([1,5])],
+["가팔환초","가산–팔공산–환성산–초례산 네 산을 부르는 이름이며, 초례봉은 남동쪽 끝 "+bd("m")+sref([5,3])],
+["산림","참나무·소나무 군락이 많음 "+bd("o")+sref([1])],
+["정상 모습","큰 바위 두 개가 마주 서 있고 표지석과 ‘팔공산 왕건 길’ 안내석(2015년 산행기) "+bd("m")+sref([5])],
+["주변","동구 숙천동 초례산 자락에 제2수목원 조성 중(2028년 7월 개관 목표, 보도 제목 기준) "+bd("m")+sref([13])]];
+var FEAT=[["🌄","탁 트인 조망","정상에서 동쪽 하양·금호, 남쪽 경산, 남서쪽 대구 시가지, 북쪽 팔공산이 보인다고 소개됩니다(2008년 기사). 공식 안내도 정상 풍경을 ‘절경’으로 소개합니다.",[4,1],"m"],
+["🌲","참나무·소나무 숲","희귀한 참나무와 소나무 군락이 많아 팔공산 식생 연구에 가치가 있다고 소개합니다.",[1],"o"],
+["🚌","도심과 가까운 길","대구시는 ‘팔공산 왕건길’ 8개 구간 중 6~8코스(호연지기길·가팔환초길·구사일생길)에 초례봉 일대를 포함합니다.",[1],"o"]];
+var STORY=[
+{h:"① 고려 태조 왕건의 제사",tags:[["m","설화"]],p:"대구시 안내는 후백제 견훤에게 공산 동수전투에서 크게 진 왕건이 이곳에서 천지신명께 제를 올려 ‘초례봉’이라 불렀다고 소개합니다. 같은 이야기가 산행기에도 전해집니다.",f:"<b>확인된 사실</b>: 927년 공산 동수전투에서 왕건이 크게 패하고 신숭겸 장군이 순절했다는 내용은 대구시 신숭겸 유적지 안내에 적혀 있습니다. <b>설화</b>: 왕건이 초례봉에서 제를 올렸다는 부분은 지역에 전해지는 이야기이며, 이를 직접 입증하는 사료는 찾지 못했습니다.",s:[1,5]},
+{h:"② 어씨 나무꾼과 선녀의 혼례",tags:[["m","설화"]],p:"어씨 성의 나무꾼이 하늘의 선녀를 만나 초례(혼례)를 올렸다는 이야기가 초례봉의 유래로 전해진다고 신문 칼럼이 소개합니다. 칼럼은 ‘약 1천500년 전’이라고 적었지만 이 연대의 근거는 확인하지 못했습니다.",f:"<b>설화</b>로만 분류합니다. 역사적 사실로 확인된 내용은 없습니다.",s:[6]},
+{h:"③ 정상 두 바위, 그리고 신방골의 초례청",tags:[["m","설화"],["m","언론"]],p:"정상에 큰 바위 두 개가 마주 서 있고, 그 사이에서 초례를 올리면 아들을 낳는다는 전설이 있다고 산행기가 전합니다. 한편 ‘초례청’은 정상 바위가 아니라 신방골 계곡 중턱에 있는 옛 건물로 소개된 곳입니다(수리못에서 약 30분). 신방골은 왕건이 이곳에서 신방을 차렸다는 전설에서 이름이 나왔다고 하며, 주민들은 ‘신배이골’이라 부른다고 합니다.",f:"<b>확인된 부분</b>: 2008년 신문 기사가 초례청 건물을 직접 답사해 소개했고, 당시 건물이 퇴락해 있었다고 적었습니다(현재 상태·출입 가능 여부는 확인하지 못함). <b>설화</b>: 신방골 이름 유래와 아들을 낳는다는 전설. <b>근거 없음</b>: ‘정상 바위가 초례청을 닮았다’는 표현은 근거를 찾지 못해 삭제했습니다.",s:[4,5]}];
+var SAFE=[
+["지정 등산로 이용","l","소방청은 지정된 등산로 이용을 안전 수칙으로 안내합니다. 입산통제 구역 여부는 산림청 안내에서 확인할 수 있습니다.",[7,8,14]],
+["암릉·바윗길 주의","m","산행기에 낙타봉 방면 안전로프 내리막, 낙타봉 암봉, 초례봉 직전 바윗길이 기록되어 있습니다. 정상 일대 암릉에 대한 공식 안내는 찾지 못했습니다.",[5]],
+["해 지기 1~2시간 전 하산","l","소방청 안내는 ‘해 지기 1~2시간 전 하산’이며, 대구소방도 일몰 전 하산을 당부했습니다. ‘2시간 전’ 고정 규정이 아니라 일반 안전 권고입니다.",[8,11]],
+["119 신고와 위치표지판","l","등산로의 국가지점번호판·산악위치표지판·지형지물을 확인해 119에 신고하라고 안내합니다. 초례봉 구간의 표지판 번호·위치는 확인하지 못했으니 현장에서 찾아 두세요.",[7,11]],
+["화기·취사·흡연 금지","l","산림보호법 제34조에 따라 산림·인접지역에서 불 피우기, 화기 소지, 흡연이 제한되며 지정 장소 밖의 취사·야영도 안 됩니다. 과태료 기준은 법령 개정으로 바뀔 수 있습니다. ‘학술림’이라서 금지된다고는 확인하지 못했습니다(법령 기준으로 적용).",[9,10]],
+["쓰레기 되가져가기","g","일반적인 산행 에티켓입니다. 이 앱에서는 별도 조항을 확인하지 않았습니다.",[]],
+["좁은 길 양보와 인사","g","일반적인 산행 에티켓입니다.",[]],
+["반려동물 목줄","g","에티켓으로 안내합니다. 법령상 의무 조문은 이 앱에서 확인하지 못했으니 관리기관 안내를 확인하세요.",[]],
+["등산스틱 고무캡","g","일반 권고입니다. 공식 규정은 확인하지 못했습니다.",[]],
+["문의","o","동구 공원녹지과 산림휴양팀 053-662-3504 (대구시 걷기코스 페이지에 기재된 문의처).",[2]]];
+var C=[
+{n:"코스 1",sub:"매여종점",title:"매여종점 출발 ‘가팔환초길’",ch:[["공식 편도 3.3km · 2시간 10분",1],["난이도: 공식 목록에 ‘상’ 표기(항목 뜻은 확인 필요)",1],["왕복 거리·시간: 자료 없음",0]],
+ desc:"대구시 팔공산 왕건길 7코스입니다. 올라가는 경로는 공식 자료로 확인했지만, 원점회귀 하산 경로·왕복 시간은 공식 자료에 없습니다. 올라온 길로 되돌아오는 것을 기본으로 계획하세요.",
+ st:[["출발","매여종점","o",[1],"공식 코스의 출발지입니다. 버스 노선·주차 여부는 확인하지 못했습니다."],
+ ["경유","사방댐","o",[1],"공식 코스 안내에 적힌 경유지입니다."],
+ ["경유","가팔환초 쉼터","o",[1],"공식 안내에 ‘쉼터’로 적힌 지점입니다. 벤치·그늘 등 시설 종류는 확인하지 못했습니다.","현장에서 시설 유무를 확인하세요."],
+ ["갈림길","매환초 삼거리","o",[1],"공식 안내에 적힌 삼거리입니다. 이정표를 확인하고 정상 방향으로 가세요."],
+ ["정상","초례봉 정상","o",[1,5],"큰 바위 두 개, 표지석, ‘팔공산 왕건 길’ 안내석이 있다고 소개한 산행기가 있습니다(2015)."],
+ ["하산","올라온 길로 하산","m",[5],"공식 하산 코스는 확인하지 못했습니다. 산행기(2015)는 정상~매여종점을 ‘한 시간 남짓’으로 기록했고, 솔숲길 약 40분, 임도, 포장도로 약 15분 순서였다고 적었습니다(개인 기록)."]]},
+{n:"코스 2",sub:"동곡지",title:"동곡지(동내동) 출발",ch:[["공식 구사일생길 4km · 1시간 50분(정상→동곡지 방향)",1],["난이도: 공식 목록에 ‘중’ 표기(항목 뜻은 확인 필요)",1],["오르는 시간: 자료 없음",0]],
+ desc:"대구시 팔공산 왕건길 8코스는 초례산에서 동곡지로 내려오는 방향으로 소개됩니다. 아래는 이를 거꾸로 오르는 순서이며, 오르막 소요시간은 공식 자료에 없습니다. ‘나불지’ 출발 코스는 근거를 찾지 못해 삭제했습니다.",
+ st:[["출발","동곡지(동내동)","o",[1],"공식 코스의 끝(내려오는 방향) 지점입니다. 대중교통·주차는 확인하지 못했습니다."],
+ ["경유","동곡체육시설","o",[1],"공식 안내에 적힌 경유지입니다."],
+ ["경유","포토존","o",[1],"공식 안내에 적힌 경유지입니다."],
+ ["정상","초례봉 정상","o",[1],"정상 풍경은 대구시가 ‘절경’으로 소개합니다."],
+ ["하산","같은 길 또는 매여종점 방면","m",[5],"산행기는 동곡지에서 올라 매여동 버스종점으로 내려오는 방법을 소개했습니다. 출발·도착지가 달라 이동 계획이 필요합니다."]],
+ ref:"참고(2008년 기사, 현재 상태 확인 필요): 지하철 1호선 안심역 1번 출구 → 동내천 → 동내2리 → 수리못(약 5분) → 신방골 계곡길 → 초례청(약 30분) → 초례봉. 안심역~초례봉 왕복 3시간 30분~4시간이라고 적었고, 길에서 살모사를 봤다고 합니다.",refs:[4]},
+{n:"코스 3",sub:"환성산 연계",title:"환성산 연계 능선(도림사 → 초례봉 → 매여종점)",ch:[["산행기 9.7km · 약 3시간 30분(필자 계획치, 2015)",5],["편도 연계(원점회귀 아님)",5],["난이도: 공식 표기 없음",0]],
+ desc:"한 신문 칼럼니스트의 산행 기록입니다. 공식 코스가 아니고 시간·거리는 개인 기록이므로 여유 있게 계획하세요. 안전로프·암봉·바윗길 구간이 있었다고 기록되어 있습니다. 갓바위~환성산~초례봉을 잇는 더 긴 약 17km 능선 산행도 보도되었습니다.",
+ st:[["출발","도림사(동구 진안동) 인근","m",[5],"산행기의 출발지입니다. 대중교통·주차는 확인하지 못했습니다."],
+ ["능선","환성재","m",[5],"능선에 올라 안부 삼거리에서 꺾어 도착하는 고개로 기록됐습니다."],
+ ["중반","환성산 정상","m",[5],"정상 표지석이 있는 공터라고 합니다. 산 높이는 자료마다 달라 적지 않았습니다."],
+ ["주의","낙타봉 방향 내리막(안전로프)","w",[5],"내려가는 길에 안전로프가 있고 잡고 내려가야 했다고 기록했습니다."],
+ ["갈림길","평광동 갈림길","m",[5],"이정표에 평광동까지 1.5km로 적혀 있었다고 합니다(2015)."],
+ ["경유","새미기재","m",[5],"옛 고갯길(다른 이름 성령)이라고 소개됩니다."],
+ ["주의","낙타봉(암봉)","w",[5],"새미기재에서 약 50분. 정상부가 뾰족한 바위라 오르기 힘들다고 적었습니다."],
+ ["주의","낙타봉~초례봉 바윗길","w",[5],"낙타봉에서 약 40분. 바윗길 가파른 하산 후 철탑·삼거리를 지나 고도가 낮아진다고 기록했습니다."],
+ ["정상","초례봉 정상","m",[5],"산행 시작부터 환성산 구간 기준 5.2km, 약 2시간 40분이라고 기록했습니다."],
+ ["하산","매여종점 방면","m",[5],"정상에서 ‘한 시간 남짓’이며 솔숲길, 임도, 포장도로 순이었다고 합니다."]]}];
+var ITEMS=["물","등산화","여벌 옷·바람막이","간식","보조배터리","모자·선크림","쓰레기 봉투","등산스틱(고무캡 사용)","상비약·밴드","라이터·버너 등 화기는 두고 가기","119 신고 방법 확인(위치표지판·국가지점번호)"];
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function lg(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function ls(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+/* ---------- 정적 렌더 ---------- */
+$("kv").innerHTML=KV.map(function(r){return "<dt>"+r[0]+"</dt><dd>"+r[1]+"</dd>"}).join("");
+$("feat").innerHTML=FEAT.map(function(f){return '<div class="card"><h3>'+f[0]+" "+f[1]+" "+bd(f[4])+sref(f[3])+"</h3><p>"+f[2]+"</p></div>"}).join("");
+$("story").innerHTML=STORY.map(function(s){return '<div class="card"><h3>'+s.h+"</h3><div>"+s.tags.map(function(t){return bd(t[0]).replace("공식",t[1]).replace("언론",t[1])}).join("")+sref(s.s)+"</div><p>"+s.p+'</p><p style="color:var(--ink);background:var(--skyl);border-radius:8px;padding:8px 10px">'+s.f+"</p></div>"}).join("");
+$("safe").innerHTML=SAFE.map(function(r){return '<div class="card"><h3>'+r[0]+" "+bd(r[1])+sref(r[3])+"</h3><p>"+r[2]+"</p></div>"}).join("");
+$("src").innerHTML=SRC.map(function(s,i){return '<li id="src-'+(i+1)+'">['+(i+1)+"] "+esc(s[0])+'<br><a href="'+s[1]+'" target="_blank" rel="noopener noreferrer">'+esc(s[1])+"</a></li>"}).join("");
+$("unv").innerHTML=UNV.map(function(u){return "<li>"+u+"</li>"}).join("");
+document.addEventListener("click",function(e){var a=e.target.closest("a[data-s]");if(!a)return;e.preventDefault();var li=$("src-"+a.dataset.s);if(!li)return;li.scrollIntoView({behavior:"smooth",block:"center"});li.classList.add("hl");setTimeout(function(){li.classList.remove("hl")},1800)});
+/* ---------- 탭 ---------- */
+var PANES=["intro","story","course","map","safety","check","time"];
+function activatePane(b,moveFocus){if(!b)return;var p=b.dataset.p;if(PANES.indexOf(p)<0)return;
+ Array.prototype.forEach.call(document.querySelectorAll(".nv"),function(x){var active=x===b;x.setAttribute("aria-selected",active?"true":"false");x.tabIndex=active?0:-1});
+ PANES.forEach(function(k){var pane=$("p-"+k);pane.classList.toggle("on",k===p);pane.setAttribute("aria-hidden",k===p?"false":"true")});
+ if(p==="map")mapShow();else mapHide();
+ b.scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"});
+ if(moveFocus)b.focus();
+ var h=document.querySelector(".hero").offsetHeight;if(window.scrollY>h)window.scrollTo({top:h,behavior:"smooth"});
+}
+$("nav").addEventListener("click",function(e){var b=e.target.closest(".nv");if(b)activatePane(b,false)});
+$("nav").addEventListener("keydown",function(e){var b=e.target.closest(".nv");if(!b)return;var i=PANES.indexOf(b.dataset.p),next=null;
+ if(e.key==="ArrowRight")next=(i+1)%PANES.length;else if(e.key==="ArrowLeft")next=(i-1+PANES.length)%PANES.length;else if(e.key==="Home")next=0;else if(e.key==="End")next=PANES.length-1;
+ if(next!==null){e.preventDefault();activatePane($("tab-"+PANES[next]),true)}
+});
+function setHH(){document.documentElement.style.setProperty("--hh",$("hd").offsetHeight+"px")}
+setHH();window.addEventListener("resize",setHH);
+/* ---------- 코스 ---------- */
+var cur=0;
+function renderTabs(){$("tabs").innerHTML=C.map(function(c,i){return '<button class="tab" role="tab" aria-selected="'+(i===cur)+'" data-i="'+i+'"><b>'+c.n+"</b>"+c.sub+"</button>"}).join("")}
+function renderCourse(){var c=C[cur],only=$("onlyO").checked;
+ $("cinfo").innerHTML='<div class="card"><h3>'+esc(c.title)+'</h3><div class="meta">'+c.ch.map(function(x){return '<span class="chip">'+esc(x[0])+(x[1]?sref([x[1]]):"")+"</span>"}).join("")+"</div><p>"+c.desc+"</p></div>";
+ var list=c.st.filter(function(s){return !only||s[2]==="o"});
+ $("tl").innerHTML=list.length?list.map(function(s){return '<li class="st '+(s[2]==="o"||s[2]==="w"?s[2]:"")+'"><div class="t">'+s[0]+"</div><h4>"+esc(s[1])+" "+bd(s[2])+sref(s[3])+"</h4><p>"+s[4]+"</p>"+(s[5]?'<div class="tip">💡 '+s[5]+"</div>":"")+"</li>"}).join(""):'<li class="st"><p>이 코스에는 공식 안내에 적힌 지점이 없습니다. 필터를 끄면 산행 기록 기반 지점을 볼 수 있습니다.</p></li>';
+ $("cnote").innerHTML=(c.ref?'<div class="card"><p>'+c.ref+sref(c.refs)+"</p></div>":"")+'<p class="note">소요시간은 코스·방향·기록 출처에 따라 다릅니다. 시설과 등산로는 현장 안내판과 관리기관(동구 공원녹지과 산림휴양팀 053-662-3504)에서 확인하세요.</p>'}
+$("tabs").addEventListener("click",function(e){var b=e.target.closest(".tab");if(!b)return;cur=+b.dataset.i;renderTabs();renderCourse()});
+$("onlyO").addEventListener("change",renderCourse);
+/* ---------- 체크리스트 ---------- */
+var CK="chorye-check-v2";
+function ckLoad(){try{var a=JSON.parse(lg(CK));return Array.isArray(a)?a.filter(function(i){return i>=0&&i<ITEMS.length}):[]}catch(e){return[]}}
+function prog(){var n=ckLoad().length;$("pt").textContent=n+" / "+ITEMS.length+" 준비 완료"+(n===ITEMS.length?" 🎉":"");$("pb").style.width=(n/ITEMS.length*100)+"%"}
+function renderCk(){var d=ckLoad();$("ck").innerHTML=ITEMS.map(function(t,i){return '<li><label><input type="checkbox" data-i="'+i+'"'+(d.indexOf(i)>-1?" checked":"")+"><span>"+esc(t)+"</span></label></li>"}).join("");prog()}
+$("ck").addEventListener("change",function(e){var i=+e.target.dataset.i,a=ckLoad(),k=a.indexOf(i);if(e.target.checked&&k<0)a.push(i);if(!e.target.checked&&k>-1)a.splice(k,1);ls(CK,JSON.stringify(a));prog()});
+var rt=null;$("reset").addEventListener("click",function(){var b=$("reset");if(!rt){b.textContent="한 번 더 누르면 초기화";rt=setTimeout(function(){rt=null;b.textContent="초기화"},3000);return}clearTimeout(rt);rt=null;b.textContent="초기화";ls(CK,"[]");renderCk()});
+/* ---------- 스톱워치 ---------- */
+var SWK="chorye-sw-v2",sw={run:false,start:0,acc:0,laps:[],course:0},tmr=null;
+function swLoad(){try{var o=JSON.parse(lg(SWK));if(o&&typeof o.acc==="number"&&Array.isArray(o.laps)&&o.course>=0&&o.course<C.length){o.acc=Math.max(0,o.acc);if(o.run&&!(o.start>0&&o.start<=Date.now())){o.run=false}sw=o}}catch(e){}}
+function swSave(){ls(SWK,JSON.stringify(sw))}
+function swEl(){return sw.acc+(sw.run?Math.max(0,Date.now()-sw.start):0)}
+function pad(n){return n<10?"0"+n:""+n}
+function fmt(ms){var s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60);s%=60;return pad(h)+":"+pad(m)+":"+pad(s)+"."+Math.floor(ms%1000/100)}
+function swChips(){$("chips").innerHTML=C[sw.course].st.map(function(s){return '<button type="button" data-n="'+esc(s[1])+'">'+esc(s[1])+"</button>"}).join("")}
+function swDraw(){var t=swEl();$("swd").textContent=fmt(t);$("swGo").textContent=sw.run?"일시정지":(t>0?"계속":"시작");$("swLap").disabled=!sw.run;$("swReset").disabled=sw.run||t===0;$("swc").disabled=t>0}
+function swLaps(){var L=sw.laps;$("lapCard").style.display=L.length?"block":"none";$("lapH").textContent="구간 기록 · "+C[sw.course].n;$("swUndo").disabled=!L.length;
+ $("laps").innerHTML=L.slice().reverse().map(function(l,i){var n=L.length-i,prev=n>1?L[n-2].t:0;return '<div class="lap"><span>'+n+". "+esc(l.n)+"<small>구간 +"+fmt(l.t-prev)+"</small></span><b>"+fmt(l.t)+"</b></div>"}).join("")}
+function swTick(){if(sw.run&&!tmr)tmr=setInterval(swDraw,100);if(!sw.run&&tmr){clearInterval(tmr);tmr=null}}
+$("swc").innerHTML=C.map(function(c,i){return '<option value="'+i+'">'+esc(c.n+" · "+c.sub)+"</option>"}).join("");
+swLoad();$("swc").value=sw.course;swChips();
+$("swc").addEventListener("change",function(){if(swEl()>0){$("swc").value=sw.course;return}sw.course=+$("swc").value;swSave();swChips();swLaps()});
+$("chips").addEventListener("click",function(e){var b=e.target.closest("button");if(b)$("swp").value=b.dataset.n});
+$("swGo").addEventListener("click",function(){if(sw.run){sw.acc+=Math.max(0,Date.now()-sw.start);sw.run=false}else{sw.start=Date.now();sw.run=true}swSave();swTick();swDraw()});
+$("swLap").addEventListener("click",function(){var v=$("swp").value.trim();sw.laps.push({n:v||("구간 "+(sw.laps.length+1)),t:swEl()});$("swp").value="";swSave();swLaps()});
+$("swUndo").addEventListener("click",function(){sw.laps.pop();swSave();swLaps()});
+var rs=null;$("swReset").addEventListener("click",function(){var b=$("swReset");if(!rs){b.textContent="한 번 더";rs=setTimeout(function(){rs=null;b.textContent="초기화"},3000);return}clearTimeout(rs);rs=null;b.textContent="초기화";sw={run:false,start:0,acc:0,laps:[],course:sw.course};swSave();swTick();swDraw();swLaps()});
+document.addEventListener("visibilitychange",function(){if(!document.hidden)swDraw()});
+/* ---------- 모달 ---------- */
+var opener=null;
+function setInert(v){["hd","mn"].forEach(function(i){var el=$(i);if(v)el.setAttribute("inert","");else el.removeAttribute("inert")});$("fOpen").style.visibility=v?"hidden":"visible"}
+function openM(from){opener=from||null;$("ov").classList.add("on");setInert(true);$("mClose").focus()}
+function closeM(){$("ov").classList.remove("on");setInert(false);if(opener&&opener.focus)opener.focus();opener=null}
+["hOpen","bOpen","fOpen"].forEach(function(i){$(i).addEventListener("click",function(){openM($(i))})});
+$("mClose").addEventListener("click",closeM);
+$("ov").addEventListener("click",function(e){if(e.target===$("ov"))closeM()});
+document.addEventListener("keydown",function(e){if(!$("ov").classList.contains("on"))return;if(e.key==="Escape")closeM();if(e.key==="Tab"){e.preventDefault();$("mClose").focus()}});
+/* ---------- 3D 지도(SRTM DEM 기반) ---------- */
+var MAPD=[
+{id:"summit",n:"초례봉 정상",el:"635.7m (대구시·한국민족문화대백과)",d:"대구 동구 팔공산맥 남동쪽 봉우리. 정상에 큰 바위 두 개가 마주 서 있고 표지석과 ‘팔공산 왕건 길’ 안내석이 있다고 소개한 산행기가 있습니다(2015).",c:"코스 1·2·3 모두의 정상",s:[1,3,5],loc:"표기 해발고도는 참고자료 / 마커 좌표는 근사 배치",big:1,u:0},
+{id:"camel",n:"낙타봉",el:"미확인",d:"환성산에서 초례봉으로 이어지는 능선의 암봉입니다. 산행기는 새미기재에서 약 50분, 낙타봉에서 초례봉까지 약 40분이라고 기록했습니다(개인 기록).",c:"코스 3",s:[5],loc:"능선 순서는 문헌 참고 / 마커 좌표는 근사 배치",u:.45},
+{id:"hwan",n:"환성산 방향 능선",el:"자료마다 달라 표기하지 않음",d:"팔공산맥은 남동쪽 초례봉에서 환성산·팔공산·가산 쪽으로 이어집니다. 이 마커는 능선이 이어지는 대략적 방향만 나타냅니다.",c:"코스 3",s:[3,5],loc:"능선 방향은 문헌 참고 / 마커 좌표는 근사 배치",u:.92}];
+var MAP={started:false,api:null};
+function mapLoadScript(u){return new Promise(function(ok,no){var s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=function(){no(new Error(u))};document.head.appendChild(s)})}
+function mapFail(m){$("mapLoad").style.display="none";$("mapErr").style.display="flex";$("mapErrMsg").textContent=m;MAP.started=false}
+function mapStart(){if(MAP.api&&MAP.api.dispose){MAP.api.dispose();MAP.api=null}MAP.started=true;$("mapLoad").style.display="flex";$("mapErr").style.display="none";
+ var p=window.THREE&&THREE.OrbitControls?Promise.resolve():mapLoadScript("https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js").then(function(){return mapLoadScript("https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js")});
+ p.then(mapBuild).catch(function(){mapFail("3D 라이브러리를 불러오지 못했습니다. 네트워크를 확인한 뒤 ‘다시 시도’를 눌러 주세요.")})}
+function mapShow(){if(!MAP.started&&!MAP.api)mapStart();else if(MAP.api)MAP.api.resume()}
+function mapHide(){if(MAP.api)MAP.api.pause()}
+$("mapRetry").addEventListener("click",mapStart);
+function mapInfo(id){var d=MAPD.filter(function(x){return x.id===id})[0];if(!d)return;
+ $("mapInfo").innerHTML="<h3>"+esc(d.n)+"</h3><dl class=\"kv\"><dt>해발고도</dt><dd>"+esc(d.el)+"</dd><dt>설명</dt><dd>"+esc(d.d)+"</dd><dt>관련 코스</dt><dd>"+esc(d.c)+"</dd><dt>출처·위치</dt><dd>"+esc(d.loc)+sref(d.s)+"</dd></dl>"}
+var GPS={watch:null,position:null,marker:null,ring:null,active:false,inMap:false};
+function gpsStatus(t){$("gpsStatus").textContent=t}
+function gpsSetButtons(){ $("gpsStart").disabled=GPS.active;$("gpsStop").disabled=!GPS.active;$("gpsFocus").disabled=!GPS.inMap }
+function gpsStop(){if(GPS.watch!==null&&navigator.geolocation)navigator.geolocation.clearWatch(GPS.watch);GPS.watch=null;GPS.active=false;gpsSetButtons();gpsStatus("실시간 위치 표시를 중지했습니다.")}
+function gpsToMap(pos){
+ var lat=pos.coords.latitude,lon=pos.coords.longitude,acc=pos.coords.accuracy;
+ GPS.position={lat:lat,lon:lon,accuracy:acc};gpsSetButtons();
+ var dx=(lon-DEM.lon)/DEM.spanLon*100,dz=-(lat-DEM.lat)/DEM.spanLat*100;
+ if(Math.abs(dx)>50||Math.abs(dz)>50){GPS.inMap=false;if(MAP.api&&MAP.api.hideGPS)MAP.api.hideGPS();gpsSetButtons();gpsStatus("위치는 확인했지만 현재 3D 지형 지도 범위 밖입니다. 초례봉 주변에서만 지도 위에 표시됩니다. (정확도 약 "+Math.round(acc)+"m)");return}
+ GPS.inMap=true;gpsSetButtons();gpsStatus("내 위치를 표시 중 · 위치 정확도 약 "+Math.round(acc)+"m"+(pos.coords.altitude!==null?" · GPS 고도 정보 수신":""));
+ if(MAP.api&&MAP.api.setGPS)MAP.api.setGPS(dx,dz,acc);
+}
+$("gpsStart").addEventListener("click",function(){
+ if(!window.isSecureContext){gpsStatus("위치 기능은 HTTPS 웹사이트 또는 localhost에서만 사용할 수 있습니다.");return}
+ if(!navigator.geolocation){gpsStatus("이 브라우저는 위치 기능을 지원하지 않습니다.");return}
+ if(GPS.active)return;GPS.active=true;gpsSetButtons();gpsStatus("위치 권한을 기다리는 중… 브라우저의 위치 권한 요청을 허용해 주세요.");
+ GPS.watch=navigator.geolocation.watchPosition(gpsToMap,function(err){var m={1:"위치 권한이 거부되었습니다. 브라우저 사이트 설정에서 위치 권한을 허용해 주세요.",2:"현재 위치를 확인할 수 없습니다. GPS 또는 기기 위치 서비스를 확인해 주세요.",3:"위치 확인 시간이 초과되었습니다. 다시 시도해 주세요."};gpsStatus(m[err.code]||"위치 정보를 가져오지 못했습니다.");if(err.code===1)gpsStop()},{enableHighAccuracy:true,maximumAge:1000,timeout:20000});
+});
+$("gpsStop").addEventListener("click",gpsStop);
+$("gpsFocus").addEventListener("click",function(){if(GPS.position&&MAP.api&&MAP.api.focusGPS)MAP.api.focusGPS()});
+var DEM={lat:35.8890,lon:128.7440,spanLat:.027,spanLon:.034,n:256,z:12};
+function tileXY(lat,lon,z){var n=Math.pow(2,z),x=(lon+180)/360*n,la=Math.max(-85.05112878,Math.min(85.05112878,lat))*Math.PI/180,y=(1-Math.asinh(Math.tan(la))/Math.PI)/2*n;return{x:x*n*256/n,y:y*n*256/n,tx:Math.floor(x),ty:Math.floor(y)}}
+async function mapGetDEM(){
+ var center=tileXY(DEM.lat,DEM.lon,DEM.z),tiles={},jobs=[];
+ for(var oy=-1;oy<=1;oy++)for(var ox=-1;ox<=1;ox++){
+  var tx=center.tx+ox,ty=center.ty+oy;
+  jobs.push((async function(tx,ty){var url="https://s3.amazonaws.com/elevation-tiles-prod/terrarium/"+DEM.z+"/"+tx+"/"+ty+".png",res=await fetch(url,{mode:"cors",cache:"force-cache"});if(!res.ok)throw new Error("고도 타일 서버 응답 오류("+res.status+")");var bmp=await createImageBitmap(await res.blob()),c=document.createElement("canvas");c.width=256;c.height=256;var cx=c.getContext("2d",{willReadFrequently:true});cx.drawImage(bmp,0,0,256,256);bmp.close();tiles[tx+"_"+ty]=cx.getImageData(0,0,256,256).data})(tx,ty));
+ }
+ await Promise.all(jobs);
+ var N=DEM.n,values=new Array((N+1)*(N+1));
+ for(var j=0;j<=N;j++)for(var i=0;i<=N;i++){
+  var lat=DEM.lat+(j/N-.5)*DEM.spanLat,lon=DEM.lon+(i/N-.5)*DEM.spanLon,q=tileXY(lat,lon,DEM.z),tx=q.tx,ty=q.ty,im=tiles[tx+"_"+ty];
+  if(!im)throw new Error("지형 타일 범위를 벗어났습니다.");
+  var px=Math.max(0,Math.min(255,Math.floor((q.x-tx*256)))),py=Math.max(0,Math.min(255,Math.floor((q.y-ty*256)))),k=(py*256+px)*4;
+  values[j*(N+1)+i]=(im[k]*256+im[k+1]+im[k+2]/256)-32768;
+ }
+ return values;
+}
+async function mapBuild(){
+ var T=THREE,box=$("mapBox"),R,values;
+ try{values=await mapGetDEM()}catch(e){mapFail("고도 타일을 불러오지 못했습니다. 인터넷 연결 또는 타일 서버 접근을 확인한 뒤 다시 시도해 주세요. ("+(e&&e.message?e.message:"요청 실패")+")");return}
+ try{R=new T.WebGLRenderer({antialias:true,alpha:false,powerPreference:"high-performance"})}catch(e){mapFail("이 기기·브라우저에서는 WebGL을 사용할 수 없습니다.");return}
+ // 화면 크기에 맞춰 최대 3840×2160 픽셀까지 렌더링합니다(4K 상한).
+ R.outputEncoding=T.sRGBEncoding;R.setPixelRatio(1);box.insertBefore(R.domElement,box.firstChild);
+ var dom=R.domElement;dom.addEventListener("webglcontextlost",function(e){e.preventDefault();mapFail("그래픽 연결이 끊어졌습니다. ‘다시 시도’를 눌러 주세요.")});
+ var scene=new T.Scene(),sky=0xcfe9f6;scene.background=new T.Color(sky);scene.fog=new T.Fog(sky,150,330);
+ var cam=new T.PerspectiveCamera(45,1,1,800);
+ scene.add(new T.HemisphereLight(0xf2fbff,0x4a6b3c,.85));var sun=new T.DirectionalLight(0xfff3d6,1.1);sun.position.set(-70,55,40);scene.add(sun);
+ var N=DEM.n,g=new T.PlaneGeometry(100,100,N,N);g.rotateX(-Math.PI/2);var ps=g.attributes.position,i,minE=Infinity,maxE=-Infinity;for(i=0;i<values.length;i++){if(values[i]<minE)minE=values[i];if(values[i]>maxE)maxE=values[i]}var range=Math.max(1,maxE-minE);
+ function H(x,z){var fx=Math.max(0,Math.min(N,(x+50)/100*N)),fz=Math.max(0,Math.min(N,(z+50)/100*N)),ix=Math.min(N-1,Math.floor(fx)),iz=Math.min(N-1,Math.floor(fz)),tx=fx-ix,tz=fz-iz;
+  var a=values[iz*(N+1)+ix],b=values[iz*(N+1)+ix+1],c=values[(iz+1)*(N+1)+ix],d=values[(iz+1)*(N+1)+ix+1];return ((a*(1-tx)+b*tx)*(1-tz)+(c*(1-tx)+d*tx)*tz-minE)*.065;
+ }
+ for(i=0;i<ps.count;i++)ps.setY(i,H(ps.getX(i),ps.getZ(i)));
+ g.computeVertexNormals();var nm=g.attributes.normal,col=new Float32Array(ps.count*3),maxH=Math.max(1,range*.065);
+ var ST=[[0,.20,.40,.22],[.25,.28,.52,.28],[.55,.45,.64,.34],[.8,.66,.74,.45],[1,.78,.76,.62]];
+ for(i=0;i<ps.count;i++){var t=Math.max(0,Math.min(1,ps.getY(i)/maxH)),k=0;while(k<ST.length-2&&t>ST[k+1][0])k++;var a=ST[k],b=ST[k+1],f=Math.max(0,Math.min(1,(t-a[0])/(b[0]-a[0]))),r=a[1]+(b[1]-a[1])*f,gg=a[2]+(b[2]-a[2])*f,bb=a[3]+(b[3]-a[3])*f;
+  var sl=1-nm.getY(i),m=Math.max(0,Math.min(1,(sl-.2)*4));r+=(.50-r)*m*.45;gg+=(.46-gg)*m*.45;bb+=(.38-bb)*m*.45;col[i*3]=r;col[i*3+1]=gg;col[i*3+2]=bb}
+ g.setAttribute("color",new T.BufferAttribute(col,3));var ter=new T.Mesh(g,new T.MeshLambertMaterial({vertexColors:true}));scene.add(ter);
+ var gr=new T.Mesh(new T.PlaneGeometry(700,700).rotateX(-Math.PI/2),new T.MeshLambertMaterial({color:0x335f3a}));gr.position.y=-.06;scene.add(gr);
+ var ex=1,hits=[],marks=[],gpsGroup=null;
+ function label(txt,big){var c=document.createElement("canvas");c.width=640;c.height=128;var x=c.getContext("2d");x.scale(2,2);x.font="bold 28px sans-serif";x.textAlign="center";x.textBaseline="middle";var w=Math.min(310,x.measureText(txt).width+26);x.fillStyle="rgba(255,255,255,.96)";x.beginPath();x.rect(160-w/2,8,w,48);x.fill();x.strokeStyle=big?"#e8452c":"#1f6b3a";x.lineWidth=3;x.stroke();x.fillStyle="#1c2b21";x.fillText(txt,160,33);var sp=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(c),depthTest:false,transparent:true}));sp.scale.set(big?20:16,big?4:3.2,1);sp.renderOrder=5;return sp}
+ var P0=[0,0],P1=[-39,30];MAPD.forEach(function(d){var u=d.u;d.x=P0[0]+(P1[0]-P0[0])*u;d.z=P0[1]+(P1[1]-P0[1])*u;d.h=H(d.x,d.z);var gp=new T.Group(),hg=d.big?9:6,cc=d.big?0xe8452c:0x2f9fd3;
+  var ln=new T.Mesh(new T.CylinderGeometry(.12,.12,hg,8),new T.MeshBasicMaterial({color:0xffffff}));ln.position.y=hg/2;gp.add(ln);var hd=new T.Mesh(new T.SphereGeometry(d.big?1.6:1.15,20,16),new T.MeshBasicMaterial({color:cc}));hd.position.y=hg+1;gp.add(hd);
+  if(d.big){var rg=new T.Mesh(new T.TorusGeometry(2.6,.18,8,32),new T.MeshBasicMaterial({color:0xffffff}));rg.rotation.x=Math.PI/2;rg.position.y=hg+1;gp.add(rg)}
+  var ht=new T.Mesh(new T.SphereGeometry(3.4,8,8),new T.MeshBasicMaterial({transparent:true,opacity:0,depthWrite:false}));ht.position.y=hg;ht.userData.id=d.id;gp.add(ht);hits.push(ht);var lb=label(d.n+(d.id==="summit"?" 635.7m":""),d.big);lb.position.y=hg+5;gp.add(lb);gp.position.set(d.x,d.h,d.z);scene.add(gp);marks.push({g:gp,d:d})});
+ var ctl=new T.OrbitControls(cam,dom);ctl.enableDamping=true;ctl.dampingFactor=.08;ctl.minDistance=8;ctl.maxDistance=230;ctl.maxPolarAngle=Math.PI/2-.06;ctl.screenSpacePanning=true;
+ var sm=MAPD[0],V={home:[[78,52,88],[0,7,0]],all:[[0,Math.max(90,maxH*3),95],[0,0,0]],top:null};
+ function vTop(){return [[sm.x+24,sm.h*ex+16,sm.z+28],[sm.x,sm.h*ex+2,sm.z]]}
+ var tw=null;function fly(v){tw={t0:performance.now(),p0:cam.position.clone(),q0:ctl.target.clone(),p1:new T.Vector3().fromArray(v[0]),q1:new T.Vector3().fromArray(v[1])}}
+ cam.position.set(78,52,88);ctl.target.set(0,7,0);$("mvHome").onclick=function(){fly(V.home)};$("mvAll").onclick=function(){fly(V.all)};$("mvTop").onclick=function(){fly(vTop());mapInfo("summit")};
+ $("mapEx").oninput=function(){ex=+this.value;ter.scale.y=ex;marks.forEach(function(m){m.g.position.y=m.d.h*ex});$("mapExL").textContent="높이 배율 ×"+ex.toFixed(1)+" (시각 보정, 실제 배율 아님)"};
+ var dn=null,rc=new T.Raycaster(),pt=new T.Vector2();dom.addEventListener("pointerdown",function(e){dn={x:e.clientX,y:e.clientY,t:Date.now()}});dom.addEventListener("pointerup",function(e){if(!dn)return;var mv=Math.hypot(e.clientX-dn.x,e.clientY-dn.y),dt=Date.now()-dn.t;dn=null;if(mv>6||dt>700)return;var rt=dom.getBoundingClientRect();pt.set((e.clientX-rt.left)/rt.width*2-1,-((e.clientY-rt.top)/rt.height)*2+1);rc.setFromCamera(pt,cam);var h=rc.intersectObjects(hits,false);if(h.length)mapInfo(h[0].object.userData.id)});
+ function size(){var w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;var px=Math.min(3840/w,2160/h);R.setPixelRatio(px);R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();var cw=dom.width,ch=dom.height;$('mapRenderInfo').textContent='현재 렌더링: '+cw.toLocaleString()+' × '+ch.toLocaleString()+' px'+(cw>=3840&&ch>=2160?' · UHD 4K':' · 화면 크기/성능에 맞춘 고해상도') }
+ var raf=0,run=false;function loop(){if(!run)return;raf=requestAnimationFrame(loop);if(tw){var k=Math.min(1,(performance.now()-tw.t0)/800),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;cam.position.lerpVectors(tw.p0,tw.p1,e);ctl.target.lerpVectors(tw.q0,tw.q1,e);if(k>=1)tw=null}ctl.update();R.render(scene,cam)}
+ function setGPS(x,z,accuracy){
+  if(!gpsGroup){gpsGroup=new T.Group();var glow=new T.Mesh(new T.CircleGeometry(2.2,32),new T.MeshBasicMaterial({color:0x1687ff,transparent:true,opacity:.22,side:T.DoubleSide,depthWrite:false}));glow.rotation.x=-Math.PI/2;glow.position.y=.25;gpsGroup.add(glow);var dot=new T.Mesh(new T.SphereGeometry(1.15,24,18),new T.MeshBasicMaterial({color:0x087cff,emissive:0x063b88}));dot.position.y=2.1;gpsGroup.add(dot);var halo=new T.Mesh(new T.TorusGeometry(1.75,.16,8,32),new T.MeshBasicMaterial({color:0xffffff}));halo.rotation.x=Math.PI/2;halo.position.y=2.1;gpsGroup.add(halo);gpsGroup.userData.glow=glow;gpsGroup.userData.dot=dot;scene.add(gpsGroup)}
+  var yy=H(x,z)*ex;gpsGroup.position.set(x,yy,z);var radius=Math.max(1.5,Math.min(18,accuracy/30));gpsGroup.userData.glow.scale.set(radius,radius,1);gpsGroup.visible=true;
+ }
+ function focusGPS(){if(!gpsGroup)return;var p=gpsGroup.position;fly([[p.x+16,p.y+13,p.z+18],[p.x,p.y,p.z]])}
+ if(GPS.position){var gx=(GPS.position.lon-DEM.lon)/DEM.spanLon*100,gz=-(GPS.position.lat-DEM.lat)/DEM.spanLat*100;if(Math.abs(gx)<=50&&Math.abs(gz)<=50){GPS.inMap=true;setGPS(gx,gz,GPS.position.accuracy)}}
+ MAP.api={resume:function(){size();if(!run){run=true;loop()}},pause:function(){run=false;cancelAnimationFrame(raf)},setGPS:setGPS,focusGPS:focusGPS,hideGPS:function(){if(gpsGroup)gpsGroup.visible=false},dispose:function(){run=false;cancelAnimationFrame(raf);ctl.dispose();g.dispose();ter.material.dispose();gr.geometry.dispose();gr.material.dispose();if(gpsGroup){gpsGroup.traverse(function(o){if(o.geometry)o.geometry.dispose();if(o.material)o.material.dispose()})}R.dispose();if(dom.parentNode)dom.parentNode.removeChild(dom)}};
+ window.addEventListener("resize",function(){if(run)size()});$("mapLoad").style.display="none";MAP.api.resume();
+}
+
+renderTabs();renderCourse();renderCk();swDraw();swLaps();swTick();gpsSetButtons();
+PANES.forEach(function(k){$("p-"+k).setAttribute("aria-hidden",k==="intro"?"false":"true")});
+openM(null);
+</script>
+</body>
+</html>
